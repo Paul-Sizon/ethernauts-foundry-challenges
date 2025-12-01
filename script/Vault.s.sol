@@ -17,7 +17,6 @@ contract LevelScript is BaseLevelScript {
 
         ITarget target = ITarget(INSTANCE);
 
-        // TODO: Implement your attack/solution here
         bytes32 password = 0x412076657279207374726f6e67207365637265742070617373776f7264203a29;
         target.unlock(password);
 
